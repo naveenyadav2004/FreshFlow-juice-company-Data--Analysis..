@@ -1,0 +1,13 @@
+No missing transaction IDs: PASS
+Transaction IDs are unique: PASS
+Day index is from 1 to 30: PASS
+Outlet codes are valid: PASS
+Product codes are valid: PASS
+Category codes are valid: PASS
+Payment codes are valid: PASS
+Quantity is positive: PASS
+Unit price is positive: PASS
+Discount rate is between 0 and 1: PASS
+Customer rating is from 1 to 5: PASS
+Net revenue is not negative: PASS
+Gross profit formula is correct: PASS

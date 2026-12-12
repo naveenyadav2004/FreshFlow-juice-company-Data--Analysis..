@@ -1,0 +1,42 @@
+FRESHFLOW JUICE COMPANY - EXECUTIVE RECOMMENDATION
+=======================================================
+
+DATA OVERVIEW
+Valid transactions used: 4977
+Rejected records: 23
+
+BUSINESS RESULTS
+Net revenue: 1795143.82
+Gross profit: 698152.25
+Gross profit margin: 38.89%
+Average transaction value: 360.69
+Average customer rating: 2.99
+
+COMPARISON RESULTS
+Top product by revenue: Mixed Fruit Smoothie
+Top outlet by revenue: Outlet A
+Highest-profit scenario in the tested assumptions: 0% discount
+
+DATA QUALITY AUDIT
+Missing transaction IDs: 0
+Duplicate transaction IDs: 1
+Missing unit prices: 2
+Invalid quantities: 3
+Invalid product codes: 1
+Invalid category codes: 3
+Invalid outlet codes: 1
+Invalid payment codes: 3
+Invalid discount rates: 2
+Invalid ratings: 2
+Negative stock values: 2
+
+RECOMMENDATIONS
+1. Monitor high-revenue products and maintain suitable stock.
+2. Compare outlet results and investigate weaker outlets.
+3. Review rejected records before using raw data for decisions.
+4. Test discount ideas carefully; this scenario is not a forecast.
+
+LIMITATIONS
+The dataset is fictional and generated for learning.
+Product cost is assumed to be 55% of gross sales.
+Scenario analysis keeps quantity fixed and does not model customer response.

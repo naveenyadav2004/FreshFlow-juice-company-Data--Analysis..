@@ -1,0 +1,24 @@
+Transaction ID,Reason
+147.0,Missing or invalid unit price
+696.0,Unknown category code
+1050.0,Invalid quantity
+1063.0,Unknown product code
+1092.0,Unknown outlet code
+1098.0,Invalid discount rate
+1168.0,Unknown category code
+1487.0,Invalid payment code
+1544.0,Duplicate transaction ID or business rule mismatch
+1735.0,Negative stock
+1817.0,Missing or invalid unit price
+1852.0,Day index outside 1 to 30
+2315.0,Invalid discount rate
+2659.0,Invalid payment code
+2833.0,Invalid quantity
+2950.0,Missing or invalid unit price
+3695.0,Unknown category code
+3841.0,Duplicate transaction ID or business rule mismatch
+3897.0,Invalid quantity
+3907.0,Negative stock
+4035.0,Invalid customer rating
+4475.0,Invalid payment code
+4846.0,Invalid customer rating

@@ -1,0 +1,12 @@
+Issue,Count
+Missing transaction IDs,0
+Duplicate transaction IDs,1
+Missing unit prices,2
+Invalid quantities,3
+Invalid product codes,1
+Invalid category codes,3
+Invalid outlet codes,1
+Invalid payment codes,3
+Invalid discount rates,2
+Invalid ratings,2
+Negative stock values,2
